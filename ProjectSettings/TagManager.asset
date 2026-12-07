@@ -12,6 +12,10 @@ TagManager:
   - Enemy
   - Powerup
   - PowBu
+  - Coin
+  - Platform
+  - PlatPowerUp
+  - Bounce
   layers:
   - Default
   - TransparentFX
@@ -19,9 +23,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Groud
+  - Deco
+  - Platform
   - 
   - 
   - 
